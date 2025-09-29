@@ -1,2 +1,5 @@
-# cmpe-259-hw1
-Collaborative Filtering
+# Collaborative Filtering
+CMPE 259 Homework
+SJSU
+
+
